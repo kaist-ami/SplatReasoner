@@ -1,0 +1,27 @@
+{
+    "frame000000.jpg": [
+        "bathtub",
+        "paper towel roll",
+        "toilet",
+        "towel",
+        "trash bin"
+    ],
+    "frame000210.jpg": [
+        "picture",
+        "shower curtain",
+        "shower head",
+        "shower wall"
+    ],
+    "frame000420.jpg": [
+        "bathtub",
+        "towel"
+    ],
+    "frame000460.jpg": [
+        "shower curtain",
+        "towel"
+    ],
+    "frame000050.jpg": [
+        "bathtub",
+        "shower curtain"
+    ]
+}

@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "selection": {
+    "eqa_metric_source": "Three archived final-method runs evaluated with the release LLM-Match pipeline.",
+    "ranking": "At least 8 scored questions, 100% completion, then mean over three archived final-method judge runs.",
+    "warning": "This is a performance-prioritized release subset, not the paper full-set benchmark."
+  },
+  "eqa": {
+    "hm3d": [
+      {
+        "episode_history": "hm3d-v0/089-hm3d-AYpsNQsWncn",
+        "scene_id": "AYpsNQsWncn",
+        "questions": 8,
+        "latest_score": 87.5,
+        "three_run_mean": 87.5
+      },
+      {
+        "episode_history": "hm3d-v0/035-hm3d-BAbdmeyTvMZ",
+        "scene_id": "BAbdmeyTvMZ",
+        "questions": 8,
+        "latest_score": 84.38,
+        "three_run_mean": 84.38
+      },
+      {
+        "episode_history": "hm3d-v0/049-hm3d-SUHsP6z2gcJ",
+        "scene_id": "SUHsP6z2gcJ",
+        "questions": 13,
+        "latest_score": 78.85,
+        "three_run_mean": 76.28
+      },
+      {
+        "episode_history": "hm3d-v0/001-hm3d-TPhiubUHKcP",
+        "scene_id": "TPhiubUHKcP",
+        "questions": 8,
+        "latest_score": 71.88,
+        "three_run_mean": 72.92
+      },
+      {
+        "episode_history": "hm3d-v0/007-hm3d-bxsVRursffK",
+        "scene_id": "bxsVRursffK",
+        "questions": 9,
+        "latest_score": 72.22,
+        "three_run_mean": 72.22
+      },
+      {
+        "episode_history": "hm3d-v0/037-hm3d-FnSn2KSrALj",
+        "scene_id": "FnSn2KSrALj",
+        "questions": 9,
+        "latest_score": 66.67,
+        "three_run_mean": 67.59
+      },
+      {
+        "episode_history": "hm3d-v0/050-hm3d-cvZr5TUy5C5",
+        "scene_id": "cvZr5TUy5C5",
+        "questions": 11,
+        "latest_score": 65.91,
+        "three_run_mean": 67.42
+      },
+      {
+        "episode_history": "hm3d-v0/013-hm3d-svBbv1Pavdk",
+        "scene_id": "svBbv1Pavdk",
+        "questions": 13,
+        "latest_score": 67.31,
+        "three_run_mean": 67.31
+      },
+      {
+        "episode_history": "hm3d-v0/014-hm3d-rsggHU7g7dh",
+        "scene_id": "rsggHU7g7dh",
+        "questions": 14,
+        "latest_score": 66.07,
+        "three_run_mean": 66.67
+      },
+      {
+        "episode_history": "hm3d-v0/021-hm3d-LT9Jq6dN3Ea",
+        "scene_id": "LT9Jq6dN3Ea",
+        "questions": 12,
+        "latest_score": 66.67,
+        "three_run_mean": 66.67
+      }
+    ],
+    "scannet": [
+      {
+        "episode_history": "scannet-v0/148-scannet-scene0203_01",
+        "scene_id": "scene0203_01",
+        "selection_role": "referring_segmentation"
+      },
+      {
+        "episode_history": "scannet-v0/157-scannet-scene0015_00",
+        "scene_id": "scene0015_00",
+        "selection_role": "referring_segmentation"
+      },
+      {
+        "episode_history": "scannet-v0/165-scannet-scene0406_00",
+        "scene_id": "scene0406_00",
+        "selection_role": "referring_segmentation"
+      },
+      {
+        "episode_history": "scannet-v0/177-scannet-scene0608_02",
+        "scene_id": "scene0608_02",
+        "selection_role": "referring_segmentation"
+      },
+      {
+        "episode_history": "scannet-v0/182-scannet-scene0645_00",
+        "scene_id": "scene0645_00",
+        "selection_role": "referring_segmentation"
+      },
+      {
+        "episode_history": "scannet-v0/127-scannet-scene0578_00",
+        "scene_id": "scene0578_00",
+        "selection_role": "eqa_score",
+        "questions": 11,
+        "latest_score": 93.18,
+        "three_run_mean": 92.42
+      },
+      {
+        "episode_history": "scannet-v0/183-scannet-scene0231_01",
+        "scene_id": "scene0231_01",
+        "selection_role": "eqa_score",
+        "questions": 10,
+        "latest_score": 87.5,
+        "three_run_mean": 89.17
+      },
+      {
+        "episode_history": "scannet-v0/128-scannet-scene0678_02",
+        "scene_id": "scene0678_02",
+        "selection_role": "eqa_score",
+        "questions": 11,
+        "latest_score": 88.64,
+        "three_run_mean": 88.64
+      },
+      {
+        "episode_history": "scannet-v0/141-scannet-scene0651_01",
+        "scene_id": "scene0651_01",
+        "selection_role": "eqa_score",
+        "questions": 9,
+        "latest_score": 86.11,
+        "three_run_mean": 86.11
+      },
+      {
+        "episode_history": "scannet-v0/152-scannet-scene0494_00",
+        "scene_id": "scene0494_00",
+        "selection_role": "eqa_score",
+        "questions": 14,
+        "latest_score": 85.71,
+        "three_run_mean": 85.71
+      }
+    ]
+  },
+  "grounding": {
+    "referring_segmentation": [
+      "scene0203_01",
+      "scene0015_00",
+      "scene0406_00",
+      "scene0608_02",
+      "scene0645_00"
+    ],
+    "scanrefer": [
+      "scene0015_00",
+      "scene0406_00",
+      "scene0645_00"
+    ],
+    "multi3drefer": [
+      "scene0015_00",
+      "scene0406_00",
+      "scene0645_00"
+    ]
+  }
+}

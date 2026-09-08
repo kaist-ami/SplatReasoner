@@ -1,0 +1,29 @@
+{
+    "frame000090.jpg": [
+        "backpack",
+        "bottle",
+        "chair",
+        "desk",
+        "mirror",
+        "power outlet",
+        "speaker",
+        "whiteboard"
+    ],
+    "frame000390.jpg": [
+        "chair",
+        "power outlet",
+        "projector",
+        "speaker",
+        "whiteboard"
+    ],
+    "frame000580.jpg": [
+        "closet door",
+        "mirror",
+        "power outlet",
+        "trash bin"
+    ],
+    "frame000030.jpg": [
+        "picture",
+        "power outlet"
+    ]
+}

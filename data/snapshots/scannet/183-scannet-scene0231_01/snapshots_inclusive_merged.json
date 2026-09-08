@@ -1,0 +1,44 @@
+{
+    "frame000350.jpg": [
+        "armchair",
+        "book",
+        "box",
+        "fireplace",
+        "picture",
+        "radiator"
+    ],
+    "frame000060.jpg": [
+        "armchair",
+        "book",
+        "cabinet",
+        "desk",
+        "potted plant"
+    ],
+    "frame000000.jpg": [
+        "armchair",
+        "book",
+        "pillow",
+        "trash bin"
+    ],
+    "frame000210.jpg": [
+        "book",
+        "couch"
+    ],
+    "frame000160.jpg": [
+        "book",
+        "lamp"
+    ],
+    "frame000450.jpg": [
+        "bed",
+        "closet wall",
+        "lamp",
+        "window"
+    ],
+    "frame000550.jpg": [
+        "box",
+        "chair",
+        "closet wall",
+        "mat",
+        "picture"
+    ]
+}

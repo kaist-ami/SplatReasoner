@@ -1,0 +1,25 @@
+{
+    "frame000110.jpg": [
+        "refrigerator",
+        "stove"
+    ],
+    "frame000130.jpg": [
+        "cabinet",
+        "range hood"
+    ],
+    "frame000450.jpg": [
+        "cabinet",
+        "sink"
+    ],
+    "frame000580.jpg": [
+        "chair"
+    ],
+    "frame000290.jpg": [
+        "cabinet",
+        "power outlet"
+    ],
+    "frame000360.jpg": [
+        "cabinet",
+        "counter"
+    ]
+}

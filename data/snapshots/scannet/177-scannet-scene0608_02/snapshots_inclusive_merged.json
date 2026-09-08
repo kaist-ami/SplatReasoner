@@ -1,0 +1,34 @@
+{
+    "frame000130.jpg": [
+        "clock",
+        "laptop",
+        "microwave",
+        "potted plant",
+        "telephone",
+        "tv stand"
+    ],
+    "frame000010.jpg": [
+        "armchair",
+        "blanket",
+        "book",
+        "coffee table",
+        "piano",
+        "plate",
+        "potted plant",
+        "trash can"
+    ],
+    "frame000480.jpg": [
+        "picture",
+        "pillow"
+    ],
+    "frame000560.jpg": [
+        "coffee table",
+        "pillow"
+    ],
+    "frame000290.jpg": [
+        "cabinet",
+        "picture",
+        "tv",
+        "window"
+    ]
+}

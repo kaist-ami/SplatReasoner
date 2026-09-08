@@ -1,0 +1,39 @@
+{
+    "frame000580.jpg": [
+        "bucket",
+        "counter",
+        "laundry detergent",
+        "sink",
+        "washing machine"
+    ],
+    "frame000010.jpg": [
+        "bag",
+        "bucket",
+        "counter",
+        "file cabinet",
+        "laundry basket",
+        "luggage",
+        "paper bag",
+        "picture",
+        "storage organizer",
+        "towel"
+    ],
+    "frame000280.jpg": [
+        "bucket",
+        "washing machine"
+    ],
+    "frame000320.jpg": [
+        "fan",
+        "washing machine"
+    ],
+    "frame000450.jpg": [
+        "closet wall",
+        "telephone"
+    ],
+    "frame000370.jpg": [
+        "bottle",
+        "poster",
+        "power outlet",
+        "refrigerator"
+    ]
+}

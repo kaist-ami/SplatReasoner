@@ -1,0 +1,60 @@
+{
+    "frame000110.jpg": [
+        "cabinet",
+        "coffee maker",
+        "counter",
+        "curtain",
+        "microwave",
+        "paper bag",
+        "power outlet",
+        "refrigerator",
+        "sink",
+        "toaster",
+        "window"
+    ],
+    "frame000068.jpg": [
+        "bed",
+        "coffee table",
+        "cushion",
+        "nightstand",
+        "pillow",
+        "telephone"
+    ],
+    "frame000032.jpg": [
+        "bathroom vanity",
+        "cabinet",
+        "folded chair",
+        "plate",
+        "power outlet",
+        "sink",
+        "stool"
+    ],
+    "frame000094.jpg": [
+        "bed",
+        "closet door",
+        "pillow"
+    ],
+    "frame000054.jpg": [
+        "cabinet",
+        "closet door",
+        "pillow",
+        "power outlet",
+        "tv"
+    ],
+    "frame000038.jpg": [
+        "chair",
+        "dining table",
+        "pillow"
+    ],
+    "frame000002.jpg": [
+        "closet wall",
+        "power outlet",
+        "trash bin"
+    ],
+    "frame000060.jpg": [
+        "bed",
+        "fan",
+        "nightstand",
+        "pillow"
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "frame000210.jpg": [
+        "bed",
+        "clock",
+        "lamp",
+        "nightstand",
+        "picture",
+        "pillow"
+    ],
+    "frame000250.jpg": [
+        "picture",
+        "pillow"
+    ],
+    "frame000140.jpg": [
+        "bathtub",
+        "bed",
+        "paper bag"
+    ],
+    "frame000500.jpg": [
+        "curtain",
+        "radiator"
+    ],
+    "frame000560.jpg": [
+        "bed",
+        "book"
+    ]
+}

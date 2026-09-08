@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "3dgs": {
+    "source": "gaussian-splatting-3d-mem",
+    "entrypoints": [
+      "train.py",
+      "runs/reconstruct.py",
+      "preprocess/hm3d/extract-frames_transforms.py",
+      "preprocess/hm3d/extract_points.py",
+      "preprocess/scannet/extract-frames_transforms.py",
+      "preprocess/scannet/extract_points.py"
+    ],
+    "extensions": [
+      "submodules/diff-gaussian-rasterization",
+      "submodules/simple-knn",
+      "submodules/fused-ssim"
+    ]
+  },
+  "pqgs": {
+    "source": "pqgs",
+    "entrypoints": [
+      "preprocessing.py",
+      "preprocessing_scannet.py",
+      "train_label.py",
+      "train.py",
+      "render_ours_camera_qa.py",
+      "render_multi3drefer.py",
+      "fine_grained_selection.py",
+      "runs/extract_features.py",
+      "runs/train_pqgs.py",
+      "runs/render_candidates.py",
+      "runs/extract_gaussian_indices.py"
+    ],
+    "extensions": [
+      "submodules/langsplat-rasterization (package: pqgs_diff_gaussian_rasterization)",
+      "submodules/simple-knn",
+      "submodules/segment-anything-langsplat"
+    ]
+  },
+  "vlm_as_judge": {
+    "source": "3D-Mem",
+    "entrypoints": [
+      "run_prefiltering_snapshot.py",
+      "run_prefiltering_scanrefer.py",
+      "make_shards.py",
+      "merge_shards.py",
+      "openeqa/answer_eqa_initial.py",
+      "openeqa/answer_eqa_novel.py",
+      "openeqa/verification.py",
+      "openeqa/select_grounding_views.py",
+      "openeqa/select_multi3drefer_views.py"
+    ]
+  },
+  "eqa_eval": {
+    "source": "GaussExplorer_eval",
+    "entrypoints": [
+      "evaluate_predictions.py",
+      "summarize_scores.py"
+    ]
+  },
+  "grounding_eval": {
+    "sources": [
+      "splatreasoner_code",
+      "pqgs/eval"
+    ],
+    "entrypoints": [
+      "labeling_gaussians_bbox_optimized.py",
+      "evaluate_scanrefer.py",
+      "evaluate_multi3drefer.py",
+      "referring_segmentation/evaluate.py"
+    ]
+  }
+}

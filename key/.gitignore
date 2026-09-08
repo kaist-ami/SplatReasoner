@@ -1,0 +1,4 @@
+*
+!.gitignore
+!load_key.sh
+!*.example.txt

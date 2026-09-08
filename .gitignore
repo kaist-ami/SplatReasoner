@@ -1,0 +1,33 @@
+# Local credentials
+key/*
+!key/.gitignore
+!key/load_key.sh
+!key/*.example.txt
+
+# Downloaded or generated data
+data/assets/
+data/frames/
+data/ground_truth/
+data/pretrained/
+data/raw/
+
+# Generated checkpoints, views, answers, and metrics
+outputs/
+
+# Separately distributed archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Build and Python artifacts
+**/__pycache__/
+*.egg-info/
+build/
+*.pyc
+*.so
+*.o
+*.a
+*.ninja
+*.ninja_deps
+*.ninja_log

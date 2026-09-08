@@ -1,0 +1,45 @@
+{
+    "frame000040.jpg": [
+        "bed",
+        "chair",
+        "closet wall",
+        "cushion",
+        "lamp",
+        "nightstand",
+        "potted plant",
+        "window"
+    ],
+    "frame000090.jpg": [
+        "closet door",
+        "picture",
+        "shelf"
+    ],
+    "frame000042.jpg": [
+        "nightstand",
+        "pillow"
+    ],
+    "frame000036.jpg": [
+        "power outlet",
+        "tissue box"
+    ],
+    "frame000086.jpg": [
+        "cabinet",
+        "microwave",
+        "power outlet",
+        "stove"
+    ],
+    "frame000034.jpg": [
+        "end table",
+        "pillow"
+    ],
+    "frame000092.jpg": [
+        "basket",
+        "cabinet",
+        "lamp",
+        "potted plant"
+    ],
+    "frame000008.jpg": [
+        "bed",
+        "pillow"
+    ]
+}

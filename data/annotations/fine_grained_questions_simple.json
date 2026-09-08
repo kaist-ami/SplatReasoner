@@ -1,0 +1,492 @@
+[
+    {
+        "question": "Which book is placed on the desk?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "book"
+        ],
+        "target_id": "022_box_1_0",
+        "description": "A book resting on top of the desk."
+    },
+    {
+        "question": "Where is the book located near the sofa?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "book"
+        ],
+        "target_id": "022_box_1_1",
+        "description": "A book placed close to the sofa."
+    },
+    {
+        "question": "Which cushion has a floral pattern?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "cushion"
+        ],
+        "target_id": "002_floor_8_0",
+        "description": "A floral-patterned cushion placed on the floor."
+    },
+    {
+        "question": "Where is the sofa located near the window?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "sofa"
+        ],
+        "target_id": "002_floor_8_1",
+        "description": "A sofa positioned close to the window."
+    },
+    {
+        "question": "Where is the stool placed by the window?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "stool"
+        ],
+        "target_id": "004_door_30_0",
+        "description": "A stool located next to the window."
+    },
+    {
+        "question": "Which chair is the black one near the window?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "chair"
+        ],
+        "target_id": "004_door_30_1",
+        "description": "A black chair positioned close to the window."
+    },
+    {
+        "question": "Which sofa is made of leather and can be used for sitting?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "sofa"
+        ],
+        "target_id": "006_cabinet_5_0",
+        "description": "A comfortable leather sofa designed for seating."
+    },
+    {
+        "question": "Where is the black leather sofa located?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "sofa"
+        ],
+        "target_id": "006_cabinet_5_1",
+        "description": "A black leather sofa placed near the cabinet."
+    },
+    {
+        "question": "Which desk has a bright ivory color?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "desk"
+        ],
+        "target_id": "008_desk_11_0",
+        "description": "A bright ivory-colored desk in the room."
+    },
+    {
+        "question": "Which desk has a tissue box on it?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "desk"
+        ],
+        "target_id": "008_desk_11_1",
+        "description": "A light-colored desk with a tissue box on top."
+    },
+    {
+        "question": "Which desk is black in color?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "desk"
+        ],
+        "target_id": "024_lamp_0_0",
+        "description": "A black-colored desk located near the lamp."
+    },
+    {
+        "question": "Which desk is placed on top of the carpet?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "desk"
+        ],
+        "target_id": "024_lamp_0_1",
+        "description": "A desk positioned directly over the carpet."
+    },
+    {
+        "question": "Which cushion is green in color?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "cushion"
+        ],
+        "target_id": "013_picture_40_0",
+        "description": "A green cushion placed on the carpet."
+    },
+    {
+        "question": "Where is the cushion placed on the carpet?",
+        "question_history": "scannet-v0/148-scannet-scene0203_01",
+        "episode_scene": "scene0203_01",
+        "selected_classes": [
+            "cushion"
+        ],
+        "target_id": "013_picture_40_1",
+        "description": "A cushion resting on top of the carpet."
+    },
+    {
+        "question": "Which cup has a lid on it?",
+        "question_history": "scannet-v0/157-scannet-scene0015_00",
+        "episode_scene": "scene0015_00",
+        "selected_classes": [
+            "cup"
+        ],
+        "target_id": "392_class_392_51_0",
+        "description": "A cup with a lid on top."
+    },
+    {
+        "question": "Which cup has a metal lid?",
+        "question_history": "scannet-v0/157-scannet-scene0015_00",
+        "episode_scene": "scene0015_00",
+        "selected_classes": [
+            "cup"
+        ],
+        "target_id": "392_class_392_51_1",
+        "description": "A cup covered with a metal lid."
+    },
+    {
+        "question": "Which chair has a red bag on it?",
+        "question_history": "scannet-v0/157-scannet-scene0015_00",
+        "episode_scene": "scene0015_00",
+        "selected_classes": [
+            "chair"
+        ],
+        "target_id": "002_floor_18_0",
+        "description": "A chair with a red bag placed on the seat."
+    },
+    {
+        "question": "Which chair has a bag on it?",
+        "question_history": "scannet-v0/157-scannet-scene0015_00",
+        "episode_scene": "scene0015_00",
+        "selected_classes": [
+            "chair"
+        ],
+        "target_id": "002_floor_18_1",
+        "description": "A chair with a bag resting on top."
+    },
+    {
+        "question": "Which desk has a remote control on it?",
+        "question_history": "scannet-v0/157-scannet-scene0015_00",
+        "episode_scene": "scene0015_00",
+        "selected_classes": [
+            "desk"
+        ],
+        "target_id": "004_door_35_0",
+        "description": "A desk with a remote control placed on the surface."
+    },
+    {
+        "question": "Which desk has papers on it?",
+        "question_history": "scannet-v0/157-scannet-scene0015_00",
+        "episode_scene": "scene0015_00",
+        "selected_classes": [
+            "desk"
+        ],
+        "target_id": "004_door_35_1",
+        "description": "A desk with several sheets of paper scattered on top."
+    },
+    {
+        "question": "Which desk is located beside the bag?",
+        "question_history": "scannet-v0/157-scannet-scene0015_00",
+        "episode_scene": "scene0015_00",
+        "selected_classes": [
+            "desk"
+        ],
+        "target_id": "004_door_35_2",
+        "description": "A desk positioned next to the bag."
+    },
+    {
+        "question": "Where is the towel placed above the toilet?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_20_0",
+        "description": "A towel located on the wall above the toilet."
+    },
+    {
+        "question": "Which towel is located below the picture frame?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_20_1",
+        "description": "A towel hanging just beneath the picture frame."
+    },
+    {
+        "question": "Which towel is hanging over the bathtub?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_21_0",
+        "description": "A towel draped over the edge of the bathtub."
+    },
+    {
+        "question": "Which towel is placed next to the toilet?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_21_1",
+        "description": "A towel located beside the toilet."
+    },
+    {
+        "question": "Which towel is hanging on the wall side?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_26_0",
+        "description": "A towel hanging along the wall."
+    },
+    {
+        "question": "Which towel is hanging on the towel rack?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_26_1",
+        "description": "A towel neatly placed on the towel rack."
+    },
+    {
+        "question": "Which towel is spread out the widest?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_29_0",
+        "description": "A towel fully spread out across the surface."
+    },
+    {
+        "question": "Which towel is next to the shower curtain?",
+        "question_history": "scannet-v0/165-scannet-scene0406_00",
+        "episode_scene": "scene0406_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "031_dresser_29_1",
+        "description": "A towel hanging beside the shower curtain."
+    },
+    {
+        "question": "Where is the plant located behind the piano?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "plant"
+        ],
+        "target_id": "040_bag_3_0",
+        "description": "A plant positioned behind the piano."
+    },
+    {
+        "question": "Where is the plant located in front of the curtain?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "plant"
+        ],
+        "target_id": "040_bag_3_1",
+        "description": "A plant placed in front of the curtain."
+    },
+    {
+        "question": "Where is the plant located in front of the window?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "plant"
+        ],
+        "target_id": "040_bag_27_0",
+        "description": "A plant positioned directly in front of the window."
+    },
+    {
+        "question": "Which plant is placed on top of the book?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "plant"
+        ],
+        "target_id": "040_bag_27_1",
+        "description": "A small plant resting on a book."
+    },
+    {
+        "question": "Where is the plant located behind the TV?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "plant"
+        ],
+        "target_id": "040_bag_28_0",
+        "description": "A plant placed behind the TV, slightly overlapping with the nearby plants."
+    },
+    {
+        "question": "Where is the plant located in the corner?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "plant"
+        ],
+        "target_id": "040_bag_28_1",
+        "description": "A plant positioned in the corner of the room."
+    },
+    {
+        "question": "Which instrument is placed on the floor?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "instrument"
+        ],
+        "target_id": "112_toaster_23_0",
+        "description": "A musical instrument lying on the floor."
+    },
+    {
+        "question": "Which instrument is standing upright?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "instrument"
+        ],
+        "target_id": "112_toaster_23_1",
+        "description": "An instrument positioned vertically in a standing position."
+    },
+    {
+        "question": "Where is the instrument located in the corner?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "instrument"
+        ],
+        "target_id": "1180_class_1180_22_0",
+        "description": "A musical instrument placed in the corner of the room."
+    },
+    {
+        "question": "Which instrument has a flower pot placed on top of it?",
+        "question_history": "scannet-v0/177-scannet-scene0608_02",
+        "episode_scene": "scene0608_02",
+        "selected_classes": [
+            "instrument"
+        ],
+        "target_id": "1180_class_1180_22_1",
+        "description": "An instrument with a flower pot resting on it."
+    },
+    {
+        "question": "Which bed is closest to the bathroom?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "bed"
+        ],
+        "target_id": "011_pillow_20_0",
+        "description": "A bed located nearest to the bathroom."
+    },
+    {
+        "question": "Which bed is farthest from the window?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "bed"
+        ],
+        "target_id": "011_pillow_20_1",
+        "description": "A bed positioned farthest from the window."
+    },
+    {
+        "question": "Which bed is closest to the window?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "bed"
+        ],
+        "target_id": "011_pillow_21_0",
+        "description": "A bed positioned closest to the window, partially overlapping with the previous one."
+    },
+    {
+        "question": "Which bed is farthest from the bathroom?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "bed"
+        ],
+        "target_id": "011_pillow_21_1",
+        "description": "A bed located farthest from the bathroom."
+    },
+    {
+        "question": "Which towel is on the bed closest to the window?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "013_picture_59_0",
+        "description": "A towel placed on the bed nearest to the window."
+    },
+    {
+        "question": "Which red towel is located near the window?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "013_picture_59_1",
+        "description": "A red towel positioned close to the window."
+    },
+    {
+        "question": "Which towel on the bed is closest to the bathroom?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "013_picture_64_0",
+        "description": "A towel lying on the bed nearest to the bathroom."
+    },
+    {
+        "question": "Which red towel is farthest from the window?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "towel"
+        ],
+        "target_id": "013_picture_64_1",
+        "description": "A red towel placed farthest from the window."
+    },
+    {
+        "question": "Where is the white curtain located in the bathroom?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "curtain"
+        ],
+        "target_id": "055_bottle_79_0",
+        "description": "A white curtain hanging inside the bathroom."
+    },
+    {
+        "question": "Which white curtain is located near the door?",
+        "question_history": "scannet-v0/182-scannet-scene0645_00",
+        "episode_scene": "scene0645_00",
+        "selected_classes": [
+            "curtain"
+        ],
+        "target_id": "055_bottle_79_1",
+        "description": "A white curtain positioned beside the door."
+    }
+]

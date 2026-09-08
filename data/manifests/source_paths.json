@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "release_data_root": "../",
+  "sources": {
+    "frames": "frames",
+    "hm3d": "raw/hm3d",
+    "scannet": "raw/scannet",
+    "scanrefer": "raw/scanrefer",
+    "base_3dgs_hm3d": "../outputs/3dgs/hm3d",
+    "base_3dgs_scannet": "../outputs/3dgs/scannet",
+    "base_3dgs_scanrefer": "../outputs/3dgs/scanrefer",
+    "eqa_renders": "../outputs/views/eqa",
+    "scanrefer_renders": "../outputs/views/scanrefer",
+    "multi3drefer_renders": "../outputs/views/multi3drefer",
+    "eqa_results": "../outputs/eqa",
+    "grounding_results": "../outputs/grounding"
+  },
+  "annotations": {
+    "open_eqa": "annotations/open-eqa-v0.json",
+    "scanrefer_val": "annotations/ScanRefer_filtered_val.json",
+    "multi3drefer_val": "annotations/multi3drefer_val.json"
+  },
+  "assets": {
+    "pq_index": "assets/index_1105_128_1024.faiss",
+    "negative_text_features": "assets/text_negative.npy"
+  },
+  "generated_in_release": {
+    "eqa_language_features": "frames/{hm3d-v0,scannet-v0}/{episode}/language_features",
+    "fine_grained_results": "../outputs/grounding/referring_segmentation",
+    "scanrefer_selection": "../outputs/grounding/scanrefer/no_novel",
+    "scanrefer_gaussian_gt": "ground_truth/labeled_gaussians_scanrefer",
+    "referring_segmentation_gaussian_gt": "ground_truth/labeled_gaussians_scannet200"
+  }
+}

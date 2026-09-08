@@ -1,0 +1,36 @@
+{
+    "frame000220.jpg": [
+        "book",
+        "coffee table",
+        "mouse",
+        "paper towel roll",
+        "pillow"
+    ],
+    "frame000300.jpg": [
+        "closet door",
+        "paper bag",
+        "radiator",
+        "shelf",
+        "tissue box"
+    ],
+    "frame000050.jpg": [
+        "picture",
+        "shelf"
+    ],
+    "frame000270.jpg": [
+        "mat",
+        "storage bin"
+    ],
+    "frame000430.jpg": [
+        "book",
+        "closet wall"
+    ],
+    "frame000040.jpg": [
+        "couch",
+        "pillow"
+    ],
+    "frame000280.jpg": [
+        "bag",
+        "sofa chair"
+    ]
+}
