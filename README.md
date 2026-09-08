@@ -22,6 +22,18 @@ Download Habitat-Matterport 3D (HM3D) and ScanNet, then extract them to the foll
 - [HM3D](https://aihabitat.org/datasets/hm3d/) → `data/raw/hm3d/`
 - [ScanNet](https://github.com/ScanNet/ScanNet) → `data/raw/scannet/`
 
+Download the required SAM, YOLO-World, and PQGS assets:
+
+```bash
+mkdir -p data/assets
+
+wget -P data/assets https://raw.githubusercontent.com/kaist-ami/Dr-Splat/main/my_utils/index_1105_128_1024.faiss
+wget -P data/assets https://raw.githubusercontent.com/kaist-ami/Dr-Splat/main/assets/text_negative.npy
+wget -P data/assets https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
+wget -P data/assets https://github.com/ultralytics/assets/releases/download/v8.2.0/sam_l.pt
+wget -P data/assets https://github.com/ultralytics/assets/releases/download/v8.2.0/yolov8x-world.pt
+```
+
 HM3D frame rendering also requires the [OpenEQA HM3D agent states](https://www.dropbox.com/scl/fi/wg1uj1gvr4tkcz9aq3tzb/open-eqa-hm3d-states-v0.tgz?rlkey=i69chnpib8ui4cfabxa3iy9oj&e=1).
 
 ```bash
@@ -91,7 +103,7 @@ Generated `data/frames/` and `data/ground_truth/` are not included in the Git re
 
 ScanRefer and Multi3DRefer annotations remain unchanged and are filtered in memory using the manifest.
 
-The separately distributed asset bundle must contain:
+The downloaded assets follow this layout:
 
 ```text
 data/assets/
