@@ -15,7 +15,7 @@ Processed queries / full evaluation queries:
 
 To evaluate the full benchmarks, run the provided pipeline on all scenes and questions in the corresponding datasets.
 
-## Prerequisites
+## 📋 Prerequisites
 
 Download Habitat-Matterport 3D (HM3D) and ScanNet, then extract them to the following paths relative to the repository root.
 
@@ -27,11 +27,11 @@ Download the required SAM, YOLO-World, and PQGS assets:
 ```bash
 mkdir -p data/assets
 
-wget -P data/assets https://raw.githubusercontent.com/kaist-ami/Dr-Splat/main/my_utils/index_1105_128_1024.faiss
-wget -P data/assets https://raw.githubusercontent.com/kaist-ami/Dr-Splat/main/assets/text_negative.npy
-wget -P data/assets https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
-wget -P data/assets https://github.com/ultralytics/assets/releases/download/v8.2.0/sam_l.pt
-wget -P data/assets https://github.com/ultralytics/assets/releases/download/v8.2.0/yolov8x-world.pt
+wget -c -O data/assets/index_1105_128_1024.faiss https://raw.githubusercontent.com/kaist-ami/Dr-Splat/main/my_utils/index_1105_128_1024.faiss
+wget -c -O data/assets/text_negative.npy https://raw.githubusercontent.com/kaist-ami/Dr-Splat/main/assets/text_negative.npy
+wget -c -O data/assets/sam_vit_h_4b8939.pth https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
+wget -c -O data/assets/sam_l.pt https://github.com/ultralytics/assets/releases/download/v8.2.0/sam_l.pt
+wget -c -O data/assets/yolov8x-world.pt https://github.com/ultralytics/assets/releases/download/v8.2.0/yolov8x-world.pt
 ```
 
 HM3D frame rendering also requires the [OpenEQA HM3D agent states](https://www.dropbox.com/scl/fi/wg1uj1gvr4tkcz9aq3tzb/open-eqa-hm3d-states-v0.tgz?rlkey=i69chnpib8ui4cfabxa3iy9oj&e=1).
@@ -55,7 +55,7 @@ data/raw/
 
 Raw HM3D and ScanNet data are not distributed with this repository.
 
-## Data
+## 📁 Data
 
 The scene and task split is fixed in `data/manifests/scenes.json`.
 
@@ -114,7 +114,7 @@ data/assets/
 └── yolov8x-world.pt
 ```
 
-## Environment
+## 🛠️ Environment
 
 3DGS and PQGS, following the [Dr. Splat (CVPR 2025)](https://github.com/kaist-ami/Dr-Splat) implementation, share one Python 3.9, PyTorch 2.2.1, CUDA 11.8 environment.
 Their CUDA rasterizers use different package names: `diff_gaussian_rasterization` and `pqgs_diff_gaussian_rasterization`.
@@ -134,7 +134,7 @@ cp key/openai_api_key.example.txt key/openai_api_key.txt
 source key/load_key.sh
 ```
 
-## 3DGS and PQGS
+## 🧠 3DGS and PQGS
 
 All commands read `data/manifests/scenes.json`. Use `--partition` and `--num-partitions` to distribute scenes across GPUs.
 
@@ -188,7 +188,7 @@ outputs/3dgs/{hm3d,scannet,scanrefer}/{scene}/
 
 
 
-## EQA Evaluation
+## ❓ EQA Evaluation
 
 The release subset contains 219 OpenEQA questions.
 
@@ -248,7 +248,7 @@ The full EM-EQA evaluation set contains 1,623 questions. It is derived from the 
 
 The exact scores are in `outputs/eqa/metrics/summary_initial_view_selection.json` and `outputs/eqa/metrics/summary_final.json`. These values are computed on the selected 20-scene subset and are not directly comparable to the full-set results reported in the paper.
 
-## 3D Grounding Evaluation
+## 🎯 3D Grounding Evaluation
 
 Novel view synthesis can also be applied to 3D grounding. This release focuses on initial view selection, which already provides strong grounding performance without additional per-query novel-view rendering.
 
@@ -334,3 +334,12 @@ outputs/views/multi3drefer/no_novel/{target_id}/gaussians_frustum/instance_*_ind
 outputs/views/referring_segmentation/no_novel/{target_id}/gaussians/instance_all_indexes.npy
 ```
 
+## 📖 Citation
+```
+@inproceedings{yu2026splatreasoner,
+    title={SplatReasoner: Enhancing Embodied Reasoning and Grounding by Novel View Synthesis},
+    author={Yu-Ji, Kim and Lee, Dahye and Jun-Seong, Kim and Hyeon-Woo, Nam and Kim, GeonU and Kwon, Yongjin and Wang, Yu-Chiang Frank and Choe, Jaesung and Oh, Tae-Hyun},
+    booktitle={ECCV},
+    year={2026}
+}
+```
