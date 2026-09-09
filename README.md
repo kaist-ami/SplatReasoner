@@ -246,7 +246,7 @@ The initial view selection result does not use novel view synthesis or the verif
 
 The full EM-EQA evaluation set contains 1,623 questions. It is derived from the 1,636 OpenEQA questions by excluding 13 questions from `scannet-v0/109-scannet-scene0648_01`, for which the author-provided episode metadata required by the pipeline is unavailable.
 
-The exact scores are in `outputs/eqa/metrics/summary_initial_view_selection.json` and `outputs/eqa/metrics/summary_final.json`. These values are computed on the selected 20-scene subset and are not directly comparable to the full-set results reported in the paper.
+The release scores are in `results/eqa/initial_view_selection.json` and `results/eqa/novel_view_synthesis_and_verification.json`. These values are computed on the selected 20-scene subset and are not directly comparable to the full-set results reported in the paper.
 
 ## 🎯 3D Grounding Evaluation
 
@@ -318,6 +318,7 @@ bash grounding_eval/run_eval.sh referring-segmentation
 | 3D Referring Segmentation | 49 / 49 | 0.1526 | 0.4857 | 0.4571 |
 
 The reported values match the included evaluation outputs. Results from API-based view selection may vary across runs.
+The release summaries are in `results/grounding/`.
 
 ### Gaussian index outputs
 
@@ -333,6 +334,10 @@ outputs/views/multi3drefer/no_novel/{target_id}/gaussians_frustum/instance_*_ind
 # 3D Referring Segmentation: initial view selection
 outputs/views/referring_segmentation/no_novel/{target_id}/gaussians/instance_all_indexes.npy
 ```
+
+## ⚖️ License
+
+SplatReasoner code is released under the [Apache License 2.0](LICENSE). Bundled third-party components retain their original licenses as provided in their respective directories.
 
 ## 📖 Citation
 ```

@@ -1,0 +1,17 @@
+{
+  "run": "initial_view_selection",
+  "questions": 219,
+  "full_evaluation_questions": 1623,
+  "llm_match": 65.41095890410959,
+  "category_llm_match": {
+    "attribute recognition": 69.23076923076923,
+    "functional reasoning": 73.91304347826087,
+    "object localization": 47.794117647058826,
+    "object recognition": 48.484848484848484,
+    "object state recognition": 90.71428571428571,
+    "spatial understanding": 61.607142857142854,
+    "world knowledge": 66.66666666666667
+  },
+  "answer_model": "gpt-4o",
+  "judge_model": "gpt-4-turbo"
+}

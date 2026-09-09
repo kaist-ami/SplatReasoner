@@ -1,0 +1,85 @@
+{
+  "benchmark": "referring_segmentation",
+  "manifest": "data/manifests/scenes.json",
+  "annotation_file": "data/annotations/fine_grained_questions_simple.json",
+  "selected_scene_ids": [
+    "scene0203_01",
+    "scene0015_00",
+    "scene0406_00",
+    "scene0608_02",
+    "scene0645_00"
+  ],
+  "scene_metrics": [
+    {
+      "queries": 14,
+      "mIoU": 0.20942463667039282,
+      "Acc@2": 0.9285714285714286,
+      "Acc@5": 0.7857142857142857,
+      "Acc@8": 0.5,
+      "Acc@10": 0.35714285714285715,
+      "Acc@15": 0.35714285714285715,
+      "Acc@20": 0.35714285714285715,
+      "scene_id": "scene0203_01",
+      "episode": "148-scannet-scene0203_01"
+    },
+    {
+      "queries": 7,
+      "mIoU": 0.1706299078116798,
+      "Acc@2": 0.42857142857142855,
+      "Acc@5": 0.42857142857142855,
+      "Acc@8": 0.42857142857142855,
+      "Acc@10": 0.42857142857142855,
+      "Acc@15": 0.42857142857142855,
+      "Acc@20": 0.42857142857142855,
+      "scene_id": "scene0015_00",
+      "episode": "157-scannet-scene0015_00"
+    },
+    {
+      "queries": 8,
+      "mIoU": 0.10151740720731238,
+      "Acc@2": 0.5,
+      "Acc@5": 0.5,
+      "Acc@8": 0.5,
+      "Acc@10": 0.5,
+      "Acc@15": 0.25,
+      "Acc@20": 0.25,
+      "scene_id": "scene0406_00",
+      "episode": "165-scannet-scene0406_00"
+    },
+    {
+      "queries": 10,
+      "mIoU": 0.17331979152343624,
+      "Acc@2": 0.8,
+      "Acc@5": 0.8,
+      "Acc@8": 0.8,
+      "Acc@10": 0.8,
+      "Acc@15": 0.2,
+      "Acc@20": 0.2,
+      "scene_id": "scene0608_02",
+      "episode": "177-scannet-scene0608_02"
+    },
+    {
+      "queries": 10,
+      "mIoU": 0.10821044778537266,
+      "Acc@2": 0.3,
+      "Acc@5": 0.2,
+      "Acc@8": 0.2,
+      "Acc@10": 0.2,
+      "Acc@15": 0.2,
+      "Acc@20": 0.2,
+      "scene_id": "scene0645_00",
+      "episode": "182-scannet-scene0645_00"
+    }
+  ],
+  "aggregate": {
+    "evaluated_scenes": 5,
+    "evaluated_queries": 49,
+    "mIoU": 0.1526204381996388,
+    "Acc@2": 0.5914285714285714,
+    "Acc@5": 0.5428571428571429,
+    "Acc@8": 0.48571428571428577,
+    "Acc@10": 0.45714285714285713,
+    "Acc@15": 0.2871428571428571,
+    "Acc@20": 0.2871428571428571
+  }
+}
