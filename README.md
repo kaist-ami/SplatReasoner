@@ -34,7 +34,7 @@ wget -c -O data/assets/sam_l.pt https://github.com/ultralytics/assets/releases/d
 wget -c -O data/assets/yolov8x-world.pt https://github.com/ultralytics/assets/releases/download/v8.2.0/yolov8x-world.pt
 ```
 
-HM3D frame rendering also requires the [OpenEQA HM3D agent states](https://www.dropbox.com/scl/fi/wg1uj1gvr4tkcz9aq3tzb/open-eqa-hm3d-states-v0.tgz?rlkey=i69chnpib8ui4cfabxa3iy9oj&e=1).
+HM3D frame rendering also requires the [OpenEQA's official HM3D agent states](https://www.dropbox.com/scl/fi/wg1uj1gvr4tkcz9aq3tzb/open-eqa-hm3d-states-v0.tgz?rlkey=i69chnpib8ui4cfabxa3iy9oj&e=1).
 
 ```bash
 mkdir -p data/raw/open-eqa-hm3d-states
