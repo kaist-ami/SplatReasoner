@@ -41,6 +41,17 @@ mkdir -p data/raw/open-eqa-hm3d-states
 tar -xzf open-eqa-hm3d-states-v0.tgz -C data/raw/open-eqa-hm3d-states
 ```
 
+[!NOTE]
+The official link above has expired. We provide a [rebuilt copy](https://www.dropbox.com/scl/fi/mqlbwd6lwkng6n3gdxxjp/open-eqa-hm3d-states-v0-rebuilt.tgz?rlkey=7xscfn8fbs289x1vuwhcickxi&st=vaci234d&dl=0) (`open-eqa-hm3d-states-v0-rebuilt.tgz`, 358 KB) instead. It is our rebuilt copy, not Meta's original file.
+With the frame renderer in this repository, it reproduces the frames of the 10 release HM3D episodes almost exactly.
+
+```bash
+wget -O open-eqa-hm3d-states-v0-rebuilt.tgz "https://www.dropbox.com/scl/fi/mqlbwd6lwkng6n3gdxxjp/open-eqa-hm3d-states-v0-rebuilt.tgz?rlkey=7xscfn8fbs289x1vuwhcickxi&dl=1"
+mkdir -p data/raw/open-eqa-hm3d-states
+tar -xzf open-eqa-hm3d-states-v0-rebuilt.tgz -C data/raw/open-eqa-hm3d-states
+```
+
+
 The extracted directories should follow this layout:
 
 ```text
