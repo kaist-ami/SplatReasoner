@@ -107,6 +107,9 @@ for question_id, score in pred.items():
     separate_scores[category].append(score)
     # separate_spl[category].append(spl(path_length, gt_path_length))
 
+if not separate_scores:
+    parser.error("No scores matched the selected questions. Check --pred_path, --dataset and --manifest.")
+
 total_scores = []
 total_spl = []
 for category, scores in separate_scores.items():
@@ -124,7 +127,7 @@ for category, scores in separate_scores.items():
 
 total_scores = np.array(total_scores)
 total_scores = 100.0 * (total_scores - 1.0) / 4.0
-total_scores = np.mean(total_scores) if total_scores.size else float("nan")
+total_scores = np.mean(total_scores)
 # total_spl = np.array(total_spl)
 # total_spl = np.mean(total_spl)
 print(f'Total: {total_scores:.2f}')
